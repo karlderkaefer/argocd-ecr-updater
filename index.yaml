@@ -2,6 +2,21 @@ apiVersion: v1
 entries:
   argocd-ecr-updater:
   - apiVersion: v2
+    appVersion: 1.4.10
+    created: "2026-12-02T01:44:03.94187725Z"
+    description: A Helm chart to update the ECR token for ECR based helm repositories
+    digest: 5e47b7fc47fbc36d649bd33968c750c5d85a795a4da409abf3970f506cebad0d
+    maintainers:
+    - name: karlderkaefer
+      url: https://github.com/karlderkaefer/argocd-ecr-updater
+    name: argocd-ecr-updater
+    sources:
+    - https://github.com/karlderkaefer/argocd-ecr-updater
+    type: application
+    urls:
+    - https://github.com/karlderkaefer/argocd-ecr-updater/releases/download/argocd-ecr-updater-0.3.43/argocd-ecr-updater-0.3.43.tgz
+    version: 0.3.43
+  - apiVersion: v2
     appVersion: 1.4.9
     created: "2026-11-01T17:41:20.562700204Z"
     description: A Helm chart to update the ECR token for ECR based helm repositories
@@ -661,4 +676,4 @@ entries:
     urls:
     - https://github.com/karlderkaefer/argocd-ecr-updater/releases/download/argocd-ecr-updater-0.2.0/argocd-ecr-updater-0.2.0.tgz
     version: 0.2.0
-generated: "2026-11-01T17:41:20.562913435Z"
+generated: "2026-12-02T01:44:03.942078231Z"
