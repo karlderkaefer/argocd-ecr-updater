@@ -1,3 +1,10 @@
+## [1.4.10](https://github.com/karlderkaefer/argocd-ecr-updater/compare/v1.4.9...v1.4.10) (2026-12-02)
+
+
+### Bug Fixes
+
+* **deps:** update golang dependencies ([#200](https://github.com/karlderkaefer/argocd-ecr-updater/issues/200)) ([331a301](https://github.com/karlderkaefer/argocd-ecr-updater/commit/331a3014bfd95fa6ad25a4bf6a97d4bf180a5c2e))
+
 ## [1.4.9](https://github.com/karlderkaefer/argocd-ecr-updater/compare/v1.4.8...v1.4.9) (2026-11-01)
 
 
